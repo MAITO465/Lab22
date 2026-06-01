@@ -1,4 +1,5 @@
 # Lab22 - Android JNI & C++ Integration ⚡
+>### Auteur : AIT OURAJLI MOHAMED
 
 Bienvenue dans le dépôt du **Lab22** ! Ce projet Android est une démonstration complète de la communication entre le monde Java et le monde natif C++ en utilisant **JNI (Java Native Interface)**, le **NDK**, et **CMake**.
 
